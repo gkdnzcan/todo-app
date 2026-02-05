@@ -1,16 +1,80 @@
-# React + Vite
+# Todo App 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Turkish / Türkçe
 
-Currently, two official plugins are available:
+Modern ve kullanıcı dostu bir görev yönetim uygulaması. Günlük görevlerinizi takip edin, tamamlanan görevleri işaretleyin ve haftalık ilerlemenizi görüntüleyin.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Özellikler ✨
+- 📅 Günlük görev yönetimi
+- ✅ Görevleri tamamlanmış olarak işaretleme
+- 📝 Görevleri düzenleme (çift tıkla)
+- 🗑️ Görevleri silme
+- 📊 Haftalık ilerleme görünümü
+- 🌙 Koyu/Açık tema geçişi
+- 💾 LocalStorage ile otomatik kayıt
+- 📱 Responsive tasarım
 
-## React Compiler
+### Teknolojiler
+- React 19
+- Vite
+- Lucide Icons
+- CSS3
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Kurulum
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tarayıcıda açın: [http://localhost:5174](http://localhost:5174)
+
+### Kullanım
+1. Görev girin ve Enter'a basın
+2. Görevleri çifte tıklayarak düzenleyin
+3. Tamamlandığını işaretlemek için checkbox'ı tıklayın
+4. Görevleri silmek için çöp kutusu ikonuna tıklayın
+5. Tarihleri gezintide sol/sağ okları kullanın
+6. "Bugüne Dön" butonuyla günümüze dönün
+
+---
+
+## English / İngilizce
+
+A modern and user-friendly task management application. Track your daily tasks, mark completed tasks, and view your weekly progress.
+
+### Features ✨
+- 📅 Daily task management
+- ✅ Mark tasks as completed
+- 📝 Edit tasks (double-click)
+- 🗑️ Delete tasks
+- 📊 Weekly progress overview
+- 🌙 Dark/Light theme toggle
+- 💾 Auto-save with LocalStorage
+- 📱 Responsive design
+
+### Technologies
+- React 19
+- Vite
+- Lucide Icons
+- CSS3
+
+### Installation
+
+```bash
+npm install
+npm run dev
+```
+
+Open in browser: [http://localhost:5174](http://localhost:5174)
+
+### Usage
+1. Enter a task and press Enter
+2. Double-click to edit tasks
+3. Click the checkbox to mark tasks as completed
+4. Click the trash icon to delete tasks
+5. Use left/right arrows to navigate dates
+6. Click "Bugüne Dön" (Go to Today) button to return to today
+
+### Author
+[gkdnzcan](https://github.com/gkdnzcan)
